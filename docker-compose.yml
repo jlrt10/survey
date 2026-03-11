@@ -1,0 +1,19 @@
+version: "1"
+
+services:
+
+ postgres:
+  image: postgres:15
+  container_name: survey_db
+  restart: always
+  ports:
+   - "5432:5432"
+  environment:
+   POSTGRES_USER: jorge
+   POSTGRES_PASSWORD: jorge123
+   POSTGRES_DB: surveys
+  volumes:
+   - postgres_data:/var/lib/postgresql/data
+
+volumes:
+ postgres_data:

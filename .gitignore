@@ -1,0 +1,7 @@
+# Node
+backend/node_modules/
+backend/dist/
+.env
+
+# Frontend
+frontend/node_modules/
