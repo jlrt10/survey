@@ -34,16 +34,16 @@ export default function SurveyResultsPage() {
         <hr />
       </div>
       {results.map((question, index) => {
-        const colors = ["#FC5A8D", "#49678D", "#898176"]
+        const colors = ['#FC5A8D', '#49678D', '#898176'];
         const data = {
           labels: question.options.map((option: any) => option.option),
           datasets: [
             {
               data: question.options.map((option: any) => option.count),
               backgroundColor: colors.slice(0, question.options.length),
-                borderColor:"#ffffff",
-                borderWidth:2,
-                hoverOffset:10
+              borderColor: '#ffffff',
+              borderWidth: 2,
+              hoverOffset: 10,
             },
           ],
         };
@@ -83,7 +83,7 @@ export default function SurveyResultsPage() {
                   },
                   responsive: true,
                   maintainAspectRatio: false,
-                  animation:{ animateRotate:true, animateScale:true }
+                  animation: { animateRotate: true, animateScale: true },
                 }}
               />
             </div>
